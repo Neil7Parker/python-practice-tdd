@@ -1,4 +1,4 @@
-"""Behavioral edge cases beyond the instructor's six original tests."""
+"""Additional tests for empty inputs and mutable objects."""
 from python_exercises import (
     ToDo,
     difference_set,
