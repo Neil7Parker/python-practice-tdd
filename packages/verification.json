@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0",
+  "installed_wheel": true,
+  "public_exports": 13,
+  "network_output_shape": [
+    2,
+    10
+  ],
+  "training_smoke_loss_before": 2.318942562663394,
+  "training_smoke_loss_after": 1.5253220770807627,
+  "training_input": "Generated identity vectors, not full MNIST",
+  "full_mnist_training_performed": false,
+  "tests_passed": 16,
+  "editable_install_verified": true,
+  "required_files_checked": 14,
+  "provided_example_completed": true,
+  "example_epochs": 50,
+  "example_data": "Generated 20 train / 10 test rows with 784 pixels; not full MNIST",
+  "pypi_publication_required": false
+}
