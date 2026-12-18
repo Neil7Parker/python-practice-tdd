@@ -15,6 +15,14 @@
   "required_files_checked": 14,
   "provided_example_completed": true,
   "example_epochs": 50,
-  "example_data": "Generated 20 train / 10 test rows with 784 pixels; not full MNIST",
-  "pypi_publication_required": false
+  "example_data": "Teacher-provided MNIST CSVs: 6000 train-file rows, 1000 test-file rows",
+  "pypi_publication_required": false,
+  "course_mnist_training_performed": true,
+  "training_samples": 5400,
+  "validation_samples": 600,
+  "test_samples_loaded": 1000,
+  "test_accuracy_evaluated": false,
+  "logged_epoch_50_loss": 0.5245,
+  "training_accuracy": 0.8756,
+  "validation_accuracy": 0.8667
 }
